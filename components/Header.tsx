@@ -79,6 +79,7 @@ export default function Header() {
               {n}<ChevronDown size={16} className={`transition ${open === n ? "rotate-180" : ""}`} />
             </button>
           ))}
+          <Link href="/pricing" className="rounded-full px-4 py-2 text-[18px] font-medium tracking-tight hover:bg-black/[.04]">Pricing</Link>
         </nav>
         <div className="hidden items-center gap-3 xl:flex">
           <Link href="/sign-in" className="px-4 py-2 text-[18px] font-medium text-brand">Sign in</Link>

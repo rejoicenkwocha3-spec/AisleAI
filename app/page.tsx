@@ -3,7 +3,8 @@ import Shell from "@/components/Shell";
 import Reveal from "@/components/Reveal";
 import HeroPanel from "@/components/HeroPanel";
 import ProductCard from "@/components/ProductCard";
-import { products, stats } from "@/lib/content";
+import { products } from "@/lib/content";
+import PlanCards from "@/components/PlanCards";
 
 const wrap = "mx-auto max-w-[1480px] px-5 md:px-10";
 const by = (slug: string) => products.find((p) => p.slug === slug)!;
@@ -124,6 +125,13 @@ export default function Home() {
           </div>
           <p className="mt-6 text-sm text-black/50">Scenarios are illustrative of how AisleAI is designed to be used, not customer testimonials.</p>
         </div>
+      </section>
+
+      {/* Pricing */}
+      <section id="pricing" className={`${wrap} py-24 md:py-36`}>
+        <Label>Pricing</Label>
+        <h2 className="mb-12 max-w-[1100px] text-[40px] leading-none tracking-tightest md:mb-16 md:text-[72px]">Simple plans that grow with your catalog</h2>
+        <PlanCards />
       </section>
 
       {/* 9 Audit */}
